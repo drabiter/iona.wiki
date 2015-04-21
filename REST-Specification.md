@@ -25,7 +25,7 @@ By giving `id` as URL parameter, a JSON representing model with that `id` will b
 **method**: PUT <br/>
 **URL**: `/model/{id}`
 
-By PUT-ing JSON representing fields change, the record with `id` will be updated and then returned as JSON.
+By PUT-ing JSON representation of the model, the record with `id` will be updated and then returned as JSON.
 
 ### Delete (DELETE)
 
